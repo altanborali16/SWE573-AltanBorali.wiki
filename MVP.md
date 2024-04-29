@@ -39,7 +39,7 @@ run npm start (on every start)
 ### Database
 For the database here are the excel files for tables.
 
-[auth_user.csv](https://github.com/altanborali16/SWE573-AltanBorali/files/15146921/auth_user.csv)
+[auth_user.csv](https://github.com/altanborali16/SWE573-AltanBorali/files/15147537/auth_user.csv)
 
 [authtoken_token.csv](https://github.com/altanborali16/SWE573-AltanBorali/files/15146939/authtoken_token.csv)
 
