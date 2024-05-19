@@ -111,6 +111,8 @@ If user is not subscribed to the community user can subscribe to the community.
 
 Also in this page there is a search bar which helps user to search on communities. 
 
+**On local run after subscribe or unsubscribe event page refreshes but in container run please refresh page**
+
 ![image](https://github.com/altanborali16/SWE573-AltanBorali/assets/93518063/8d27bf15-137c-40a4-8946-09269fc18b69)
 
 Example of search : 
