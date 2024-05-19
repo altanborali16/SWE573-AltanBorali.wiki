@@ -27,7 +27,7 @@ In home page user meets with navbar:
 * Communities : On click user directed to the all communities
 * User : Is a dropdown
 * * Logout : On click logs out and directed to the login page
-* * User Settings : On click user directed to the user profile
+* * User Profile : On click user directed to the user profile
 
 On home page:
 If user has no communities and any subscribed communities that means there is no posts that user can view.
