@@ -97,7 +97,20 @@ Owner view shown below :
 
 ### Create Template
 
+On community page if user is the admin, after clicking "Create Template" button a modal will appears shown below.
+
+![image](https://github.com/altanborali16/SWE573-AltanBorali/assets/93518063/a06b5c33-516b-43eb-b666-bab88c6ac63c)
+
+User should enter a template name
+
+User can create new field name and field type. After entering field name and field name and pressing "Add Field" button that selection will be added. After that field name and field type sections becomes empty again. User can add as much as wanted. After clicking "Create Template" button new template will be added.  
+
 ### Create Post
+
+On community page under Community Templates section every template has a "Create Post" button. By clicking user can create a post with selected template.
+
+![image](https://github.com/altanborali16/SWE573-AltanBorali/assets/93518063/3a99faf6-7094-4625-8670-75a2308498ba)
+
 
 # Communities Page
 
